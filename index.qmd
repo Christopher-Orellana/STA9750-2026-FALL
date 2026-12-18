@@ -11,7 +11,7 @@ title: "Christopher Orellana"
 ## Final Project
 
 - [Individual Report – Recovery After Launch Failure](individual_report.html)
-- Team Summary Report – Coming soon
+- [Team Summary Report – Commercial vs. Government Rocket Launch Reliability](summary_report.html)
 
 ## About Me
 
